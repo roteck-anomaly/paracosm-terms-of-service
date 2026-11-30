@@ -45,7 +45,7 @@
     <header>
         <div class="brand">Paracosm</div>
         <h1>Terms of Service</h1>
-        <p class="updated">Last updated: November 29, 2026 (revision 4)</p>
+        <p class="updated">Last updated: November 29, 2026 (revision 5)</p>
     </header>
 
     <main>
@@ -86,18 +86,21 @@
                 locations, and stories, and for playing through those stories as a
                 character of your own. Your content is stored on your device, and
                 Paracosm sends it to Venice when a story or portrait needs to be
-                written. Paracosm chooses the model for each request.
+                written, or, if you turn on "Use Claude instead of Venice" with your
+                own Claude API key, sends story requests to Anthropic instead.
+                Paracosm chooses the model for each request.
             </p>
             <p>
                 The AI models that write the stories and draw the portraits are
-                operated by third parties, reached through Venice (venice.ai), not by
-                the developer. The developer does not control what those models write
+                operated by third parties, reached through Venice (venice.ai), or
+                through Anthropic (anthropic.com) when you use your own Claude API
+                key, not by the developer. The developer does not control what those models write
                 or draw, and cannot see or review your stories.
             </p>
         </section>
 
         <section>
-            <h2>4. Your Venice API Key and Charges</h2>
+            <h2>4. Your API Keys and Charges</h2>
             <p>
                 To use Paracosm's AI features, you add your own API key from Venice.
                 When you do:
@@ -134,6 +137,39 @@
                     and can protect it with your device's lock screen.
                 </li>
             </ul>
+            <p>
+                You can also add your own Claude API key from Anthropic and turn on
+                "Use Claude instead of Venice" in API Keys. While it is on:
+            </p>
+            <ul>
+                <li>
+                    Your use of Anthropic is a relationship between you and Anthropic,
+                    and is governed by Anthropic's own <a
+                    href="https://www.anthropic.com/legal/commercial-terms">Commercial
+                    Terms of Service</a>, <a
+                    href="https://www.anthropic.com/legal/aup">Usage Policy</a>, and <a
+                    href="https://www.anthropic.com/legal/privacy">Privacy Policy</a>.
+                    Requests come from your own Anthropic account, so its policies
+                    apply to that account directly.
+                </li>
+                <li>
+                    Anthropic bills your Anthropic account directly for every story
+                    request Paracosm makes with that key, and you are responsible for
+                    all of those charges. Character portraits and scenes are still
+                    drawn by Venice and billed to your Venice account.
+                </li>
+                <li>
+                    Anthropic reports how many tokens each request used, not what it
+                    cost, so the costs Paracosm shows for these requests are worked out
+                    from Anthropic's published prices and may differ slightly from what
+                    Anthropic charges. Your Anthropic account is the authoritative
+                    record of what you have been charged.
+                </li>
+                <li>
+                    You are responsible for keeping that key secure too. Paracosm stores
+                    it the same way as your Venice key.
+                </li>
+            </ul>
         </section>
 
         <section>
@@ -160,14 +196,15 @@
                 policies. If a purchase is refunded, Paracosm is locked again.
             </p>
             <p>
-                Neither the trial nor the unlock covers Venice's charges, which are
-                always billed to your own Venice account.
+                Neither the trial nor the unlock covers Venice's charges, or
+                Anthropic's if you use your own Claude API key, which are always billed
+                to your own Venice or Anthropic account.
             </p>
             <p>
                 You can also donate to support Paracosm, through Google Play, as often
                 as you like. Donations are always optional. A donation does not
-                replace the "Unlock Paracosm" purchase, and never covers Venice's
-                charges. Donating makes you a supporter: Paracosm shows a Supporter
+                replace the "Unlock Paracosm" purchase, and never covers Venice's or
+                Anthropic's charges. Donating makes you a supporter: Paracosm shows a Supporter
                 badge, supporters' reports are looked at first, and supporters can be
                 given Supporter roles in Paracosm's Discord server. Donations are processed by
                 Google Play and are subject to Google Play's terms and refund
@@ -250,9 +287,10 @@
                     permission to use.
                 </li>
                 <li>
-                    Use Paracosm to break Venice's terms or policies, or those of the
-                    companies that make its models, or try to get around their safety
-                    measures.
+                    Use Paracosm to break Venice's terms or policies, those of the
+                    companies that make its models, or, if you use your own Claude API
+                    key, Anthropic's terms or Usage Policy, or try to get around their
+                    safety measures.
                 </li>
                 <li>
                     Interfere with Paracosm's services, such as its trial system or
@@ -266,8 +304,9 @@
             </p>
             <p>
                 Venice may suspend or close your Venice account if you break its
-                policies. The developer is not responsible for any action Venice takes
-                against your account.
+                policies, and Anthropic may do the same to your Anthropic account if
+                you use your own Claude API key. The developer is not responsible for
+                any action Venice or Anthropic takes against your account.
             </p>
         </section>
 
@@ -311,7 +350,8 @@
                 for any indirect, incidental, special, consequential, or punitive
                 damages, or for any loss of data, content, or profits, arising from
                 your use of Paracosm. This includes charges Venice makes to your
-                Venice account.
+                Venice account, and charges Anthropic makes to your Anthropic account
+                if you use your own Claude API key.
             </p>
             <p>
                 To the fullest extent permitted by law, the developer's total
